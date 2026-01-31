@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suad - Web Developer & WordPress Developer</title>
+    <meta name="description" content="Suad is a Web Developer based in Kerala, India. I specialize in building custom, responsive, and high-performance websites using modern technologies and WordPress.">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Fixed Header Background -->
+    <div class="header-bg-fixed">
+        <img src="assets/images/header-bg-color.png" alt="" class="w-full">
+    </div>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <a href="#top" class="logo font-ovo" style="font-size: 2.25rem; font-weight: 600;">
+            Suad<span style="color: var(--primary-color);">.</span>
+        </a>
+
+        <ul class="nav-links font-ovo">
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">My Work</a></li>
+            <li><a href="#contact">Contact me</a></li>
+        </ul>
+
+        <div class="flex items-center gap-4">
+
+            <a href="#contact" class="btn btn-secondary font-ovo hidden font-medium" style="display: none; padding: 0.375rem 2rem;">
+                Contact
+                <img src="assets/icons/arrow-icon.png" alt="" class="dark:hidden" style="width: 0.75rem;">
+                <img src="assets/icons/arrow-icon-dark.png" alt="" class="hidden dark:block" style="width: 0.75rem;">
+            </a>
+            <!-- Using style="display: none" and media query in CSS to show on desktop -->
+            <style>
+                @media (min-width: 1024px) {
+                    nav .btn-secondary { display: flex !important; }
+                }
+            </style>
+
+            <button class="mobile-menu-btn" onclick="openMenu()">
+                <img src="assets/icons/menu-black.png" alt="" class="w-6 dark:hidden" style="width: 1.5rem;">
+                <img src="assets/icons/menu-white.png" alt="" class="hidden dark:block" style="width: 1.5rem;">
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <ul id="mobile-menu" class="mobile-menu font-ovo">
+            <div class="absolute" style="top: 1.5rem; right: 1.5rem;" onclick="closeMenu()">
+                <img src="assets/icons/close-black.png" alt="" class="w-5 dark:hidden" style="width: 1.25rem; cursor: pointer;">
+                <img src="assets/icons/close-white.png" alt="" class="hidden dark:block" style="width: 1.25rem; cursor: pointer;">
+            </div>
+            <li><a href="#top" onclick="closeMenu()">Home</a></li>
+            <li><a href="#about" onclick="closeMenu()">About me</a></li>
+            <li><a href="#services" onclick="closeMenu()">Services</a></li>
+            <li><a href="#work" onclick="closeMenu()">My Work</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact me</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="top" class="hero">
+        <img src="assets/images/profile-pic.png" alt="Profile" class="profile-img">
+        <h3>
+            Hi! I'm Suad
+            <img src="assets/icons/hand-icon.png" alt="Hand" style="width: 1.5rem; margin-bottom: 0.25rem;">
+        </h3>
+        <h1>Web Developer based in Kerala, India.</h1>
+        <p class="font-ovo" style="max-width: 42rem;">
+            I am a Web Developer from Kerala, India, with expertise in creating custom websites, responsive designs, and functional digital solutions.
+        </p>
+        <div class="flex flex-col items-center gap-4 mt-4" style="flex-direction: row;">
+            <a href="#contact" class="btn btn-primary font-ovo">
+                contact me <img src="assets/icons/right-arrow-white.png" alt="" style="width: 1rem;">
+            </a>
+            <a href="assets/images/dev-icon.png" download class="btn btn-secondary font-ovo">
+                my resume <img src="assets/icons/download-icon.png" alt="" class="dark:invert" style="width: 1rem;">
+            </a>
+        </div>
+        <!-- Update flex-direction for mobile via style tag or css file if not covered -->
+        <style>
+             @media (max-width: 640px) {
+                .hero .flex { flex-direction: column; }
+             }
+        </style>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="container about">
+        <h4 class="section-subtitle">Introduction</h4>
+        <h2 class="section-title">About me</h2>
+
+        <div class="about-content">
+            <div class="relative">
+                <img src="assets/images/profile-pic.png" alt="Profile" class="about-img">
+            </div>
+            <div style="flex: 1;">
+                <p class="font-ovo" style="margin-bottom: 2.5rem;">
+                    I am an experienced Web Developer with a passion for building functional, high-performance websites. I specialize in turning ideas into reality through custom web development and expert WordPress solutions.
+                </p>
+
+                <ul class="info-list">
+                    <li class="info-card">
+                        <img src="assets/icons/code-icon.png" alt="" class="dark:hidden" style="width: 1.75rem; margin-top: 0.75rem;">
+                        <img src="assets/icons/code-icon-dark.png" alt="" class="hidden dark:block" style="width: 1.75rem; margin-top: 0.75rem;">
+                        <h3 class="font-ovo" style="margin: 1rem 0; font-weight: 600;">Languages</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-light);">HTML, CSS, JS, React, Next.js, WordPress, PHP</p>
+                    </li>
+                    <li class="info-card">
+                        <img src="assets/icons/project-icon.png" alt="" class="dark:hidden" style="width: 1.75rem; margin-top: 0.75rem;">
+                        <img src="assets/icons/project-icon-dark.png" alt="" class="hidden dark:block" style="width: 1.75rem; margin-top: 0.75rem;">
+                        <h3 class="font-ovo" style="margin: 1rem 0; font-weight: 600;">Projects</h3>
+                        <p style="font-size: 0.875rem; color: var(--text-light);">Built more than 5 projects</p>
+                    </li>
+                </ul>
+
+                <h4 class="font-ovo" style="margin: 1.5rem 0; color: var(--text-light);">Tools i use</h4>
+                <ul class="tool-list">
+                    <li class="tool-item"><img src="assets/icons/vscode.png" alt="VS Code" style="width: 1.25rem;"></li>
+                    <li class="tool-item"><img src="assets/icons/firebase.png" alt="Firebase" style="width: 1.25rem;"></li>
+                    <li class="tool-item"><img src="assets/icons/wordpress.png" alt="WordPress" style="width: 1.25rem;"></li>
+                    <li class="tool-item"><img src="assets/icons/figma.png" alt="Figma" style="width: 1.25rem;"></li>
+                    <li class="tool-item"><img src="assets/icons/git.png" alt="Git" style="width: 1.25rem;"></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="container">
+        <h4 class="section-subtitle">What I offer</h4>
+        <h2 class="section-title">My Services</h2>
+        <p class="text-center font-ovo" style="max-width: 42rem; margin: 1.25rem auto;">
+            I am a Web Developer & WordPress Developer from Kerala, India, offering a full range of services to build your online presence, from custom code to content management systems.
+        </p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="assets/icons/web-icon.png" alt="" style="width: 2.5rem;">
+                <h3 class="font-ovo" style="font-size: 1.125rem; margin: 1rem 0; font-weight: 600;">Web Development</h3>
+                <p style="font-size: 0.875rem; color: var(--text-light); line-height: 1.5;">Building fast, responsive websites with HTML, CSS, JavaScript, and modern frameworks.</p>
+                <a href="#" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; margin-top: 1.25rem;">
+                    Read more <img src="assets/icons/right-arrow.png" alt="" style="width: 1rem;">
+                </a>
+            </div>
+            
+            <div class="service-card">
+                <img src="assets/icons/graphics-icon.png" alt="" style="width: 2.5rem;">
+                <h3 class="font-ovo" style="font-size: 1.125rem; margin: 1rem 0; font-weight: 600;">WordPress Dev</h3>
+                <p style="font-size: 0.875rem; color: var(--text-light); line-height: 1.5;">Custom themes, Elementor, plugins, and site customization for your unique needs.</p>
+                <a href="#" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; margin-top: 1.25rem;">
+                    Read more <img src="assets/icons/right-arrow.png" alt="" style="width: 1rem;">
+                </a>
+            </div>
+
+            <div class="service-card">
+                <img src="assets/icons/mobile-icon.png" alt="" style="width: 2.5rem;">
+                <h3 class="font-ovo" style="font-size: 1.125rem; margin: 1rem 0; font-weight: 600;">Responsive Design</h3>
+                <p style="font-size: 0.875rem; color: var(--text-light); line-height: 1.5;">Ensuring your website looks and works perfectly on all devices, from desktops to mobiles.</p>
+                <a href="#" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; margin-top: 1.25rem;">
+                    Read more <img src="assets/icons/right-arrow.png" alt="" style="width: 1rem;">
+                </a>
+            </div>
+
+            <div class="service-card">
+                <img src="assets/icons/ui-icon.png" alt="" style="width: 2.5rem;">
+                <h3 class="font-ovo" style="font-size: 1.125rem; margin: 1rem 0; font-weight: 600;">UI/UX Design</h3>
+                <p style="font-size: 0.875rem; color: var(--text-light); line-height: 1.5;">Designing intuitive and engaging user interfaces for a seamless user experience.</p>
+                <a href="#" style="display: flex; align-items: center; gap: 0.5rem; font-size: 0.875rem; margin-top: 1.25rem;">
+                    Read more <img src="assets/icons/right-arrow.png" alt="" style="width: 1rem;">
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="container">
+        <h4 class="section-subtitle">My portfolio</h4>
+        <h2 class="section-title">My latest work</h2>
+        <p class="text-center font-ovo" style="max-width: 42rem; margin: 1.25rem auto;">
+            Welcome to my web development portfolio! Explore a collection of projects showcasing my expertise in Web & WordPress development.
+        </p>
+
+        <div class="work-grid">
+            <div class="work-card" style="background-image: url('assets/images/work-1.png');">
+                <div class="work-info">
+                    <div>
+                        <h2 style="font-weight: 600;">Business Website</h2>
+                        <p style="font-size: 0.875rem; color: #374151;">Web Design</p>
+                    </div>
+                    <div class="work-icon-box">
+                        <img src="assets/icons/send-icon.png" alt="" style="width: 1.25rem;">
+                    </div>
+                </div>
+            </div>
+
+             <div class="work-card" style="background-image: url('assets/images/work-3.png');">
+                <div class="work-info">
+                    <div>
+                        <h2 style="font-weight: 600;">WordPress Site</h2>
+                        <p style="font-size: 0.875rem; color: #374151;">Web Design</p>
+                    </div>
+                    <div class="work-icon-box">
+                        <img src="assets/icons/send-icon.png" alt="" style="width: 1.25rem;">
+                    </div>
+                </div>
+            </div>
+
+            <div class="work-card" style="background-image: url('assets/images/work-4.png');">
+                <div class="work-info">
+                    <div>
+                        <h2 style="font-weight: 600;">UI/UX Project</h2>
+                        <p style="font-size: 0.875rem; color: #374151;">UI/UX Design</p>
+                    </div>
+                    <div class="work-icon-box">
+                        <img src="assets/icons/send-icon.png" alt="" style="width: 1.25rem;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center" style="margin-top: 5rem;">
+            <a href="#" class="btn btn-secondary font-ovo" style="margin: 0 auto; display: inline-flex;">
+                Show more
+                <img src="assets/icons/right-arrow-bold.png" alt="" class="dark:hidden" style="width: 1rem;">
+                <img src="assets/icons/right-arrow-bold-dark.png" alt="" class="hidden dark:block" style="width: 1rem;">
+            </a>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="container contact">
+        <h4 class="section-subtitle">Connect with me</h4>
+        <h2 class="section-title">Get in touch</h2>
+        <p class="text-center font-ovo" style="max-width: 42rem; margin: 1.25rem auto;">
+            I'd love to hear from you! If you have any questions, comments or feedback, please use the form below.
+        </p>
+
+        <form action="https://formsubmit.co/muhammedsuadck1@gmail.com" method="POST" class="contact-form font-ovo">
+             <!-- Using hidden inputs for configuration similar to React component logic -->
+            <input type="hidden" name="_subject" value="New Website Enquiry">
+            <input type="hidden" name="_captcha" value="false">
+
+            <div class="form-inputs">
+                <input type="text" name="name" placeholder="Enter your name" required>
+                <input type="email" name="email" placeholder="Enter your email" required>
+            </div>
+            <textarea name="message" rows="6" placeholder="Enter your message" required style="margin-bottom: 1.5rem;"></textarea>
+            
+            <button type="submit" class="btn btn-primary" style="background: rgba(0,0,0,0.8); color: white; margin: 0 auto;">
+                Submit now <img src="assets/icons/right-arrow-white.png" alt="" style="width: 1rem;">
+            </button>
+            <style>
+                .dark button[type="submit"] { background: transparent; border: 1px solid rgba(255,255,255,0.3); }
+                .dark button[type="submit"]:hover { background-color: var(--dark-hover); }
+            </style>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-flex">
+            <div style="text-align: center;">
+                 <a href="#top" class="logo font-ovo" style="font-size: 2.25rem; font-weight: 600; display: block; margin-bottom: 0.5rem;">
+                    Suad<span style="color: var(--primary-color);">.</span>
+                </a>
+                <div style="display: flex; align-items: center; gap: 0.5rem; justify-content: center;">
+                    <img src="assets/icons/mail_icon.png" alt="" class="dark:hidden" style="width: 1.25rem;">
+                    <img src="assets/icons/mail_icon_dark.png" alt="" class="hidden dark:block" style="width: 1.25rem;">
+                    <a href="mailto:hello@suad.dev">hello@suad.dev</a>
+                </div>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem; border-top: 1px solid var(--border-color); padding-top: 1.5rem; display: flex; flex-direction: column; align-items: center; justify-content: space-between;">
+            <p>© 2026 Suad. All rights reserved.</p>
+            <ul class="social-links" style="margin-top: 1rem;">
+                <li><a href="#" target="_blank">GitHub</a></li>
+                <li><a href="#" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
+        <style>
+            @media (min-width: 640px) {
+                footer div:last-child { flex-direction: row; }
+                footer ul.social-links { margin-top: 0; }
+            }
+        </style>
+    </footer>
+
+    <script>
+        const nav = document.getElementById('navbar');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+
+        // Scroll Effect
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        function openMenu() {
+            mobileMenu.classList.add('active');
+        }
+        function closeMenu() {
+            mobileMenu.classList.remove('active');
+        }
+
+        // Dark Mode
+
+    </script>
+</body>
+</html>
